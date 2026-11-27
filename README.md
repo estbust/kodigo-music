@@ -6,27 +6,6 @@ Aplicación de música desarrollada con React, Vite y React Router DOM. Incluye 
 
 [Abrir Kodigo Music en Vercel](https://kodigo-music-six-weld.vercel.app/)
 
-La primera publicación se hizo mediante Netlify Drop. Para conservar esta dirección y quitar la contraseña provisional, el propietario debe reclamar el sitio en su cuenta de Netlify antes de que venza el plazo de una hora. Si la publicación vence, se puede volver a publicar la carpeta `dist` desde una cuenta de Netlify y utilizar la nueva dirección.
-
-## Ejecutar en tu computadora
-
-1. Extrae el ZIP y abre una terminal dentro de la carpeta que contiene `package.json`.
-2. Con Node.js 22 y npm instalados, ejecuta los siguientes comandos.
-
-```bash
-npm install
-npm run dev
-```
-
-Abre la dirección local que Vite imprime en la terminal. Para compilar los archivos de producción y probarlos desde un servidor local, ejecuta lo siguiente.
-
-```bash
-npm run build
-npm run preview
-```
-
-El ZIP incluye una compilación lista en `dist/`. Con Python también puedes probarla desde la carpeta del proyecto mediante `python -m http.server 8000 --directory dist` y abrir `http://localhost:8000`.
-
 ## Cómo funciona
 
 | Requisito | Implementación |
