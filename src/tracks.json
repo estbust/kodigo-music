@@ -1,0 +1,74 @@
+[
+  {
+    "id": "neon",
+    "title": "Neón a medianoche",
+    "artist": "Vera Norte",
+    "session": "pulso",
+    "duration": 18.34,
+    "src": "./audio/neon.wav",
+    "cover": "./covers/pulso.webp"
+  },
+  {
+    "id": "circuito",
+    "title": "Circuito lunar",
+    "artist": "Vera Norte",
+    "session": "pulso",
+    "duration": 17.2,
+    "src": "./audio/circuito.wav",
+    "cover": "./covers/pulso.webp"
+  },
+  {
+    "id": "sal",
+    "title": "Sal en la piel",
+    "artist": "Isla Sur",
+    "session": "costa",
+    "duration": 23.02,
+    "src": "./audio/sal.wav",
+    "cover": "./covers/costa.webp"
+  },
+  {
+    "id": "marea",
+    "title": "Marea lenta",
+    "artist": "Isla Sur",
+    "session": "costa",
+    "duration": 24.06,
+    "src": "./audio/marea.wav",
+    "cover": "./covers/costa.webp"
+  },
+  {
+    "id": "paralaje",
+    "title": "Paralaje",
+    "artist": "Nube Polar",
+    "session": "orbita",
+    "duration": 27.87,
+    "src": "./audio/paralaje.wav",
+    "cover": "./covers/orbita.webp"
+  },
+  {
+    "id": "azul",
+    "title": "Azul profundo",
+    "artist": "Nube Polar",
+    "session": "orbita",
+    "duration": 29.44,
+    "src": "./audio/azul.wav",
+    "cover": "./covers/orbita.webp"
+  },
+  {
+    "id": "lado-b",
+    "title": "Lado B",
+    "artist": "Casa Cinta",
+    "session": "cinta",
+    "duration": 25.2,
+    "src": "./audio/lado-b.wav",
+    "cover": "./covers/cinta.webp"
+  },
+  {
+    "id": "domingo",
+    "title": "Domingo en cinta",
+    "artist": "Casa Cinta",
+    "session": "cinta",
+    "duration": 26.46,
+    "src": "./audio/domingo.wav",
+    "cover": "./covers/cinta.webp"
+  }
+]
