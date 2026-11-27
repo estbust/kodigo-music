@@ -4,7 +4,7 @@ Aplicación de música desarrollada con React, Vite y React Router DOM. Incluye 
 
 ## Sitio web
 
-[Abrir Kodigo Music en Netlify](https://fluffy-kheer-9d0776.netlify.app/)
+[Abrir Kodigo Music en Vercel](https://kodigo-music-six-weld.vercel.app/)
 
 La primera publicación se hizo mediante Netlify Drop. Para conservar esta dirección y quitar la contraseña provisional, el propietario debe reclamar el sitio en su cuenta de Netlify antes de que venza el plazo de una hora. Si la publicación vence, se puede volver a publicar la carpeta `dist` desde una cuenta de Netlify y utilizar la nueva dirección.
 
